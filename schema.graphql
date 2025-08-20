@@ -1,0 +1,14 @@
+type Owner @entity {
+	id: ID! # owner address
+	balance: BigInt! # balance of the token
+}
+
+type Transfer @entity {
+	id: ID!
+	from: Owner!
+	to: Owner!
+	amount: BigInt!
+	timestamp: DateTime!
+	slot: Int!
+	signature: String!
+}

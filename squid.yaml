@@ -1,0 +1,15 @@
+manifestVersion: subsquid.io/v0.1
+name: msol-squid
+description: An example Solana squid
+build: 
+deploy:
+  addons:
+    postgres: 
+  processor:
+    cmd:
+      - node
+      - lib/main.js
+  api:
+    cmd:
+      - npx
+      - squid-graphql-server
